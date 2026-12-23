@@ -9,4 +9,9 @@ This is a circular audio visualizer that is playable on the web. I created it mo
 
 ## Song
 
-As a part of this project I made a quick song using [Bosca Ceoil Blue](https://humnom.net/apps/boscaceoil/beta/). I think it sounds good, but its really just random button mashing (i just started placing notes really).
+As a part of this project I made a quick song using [Bosca Ceoil Blue](https://humnom.net/apps/boscaceoil/beta/). I think it sounds good, but its really just random button mashing (i just started placing notes really). The song is located in the "Song" folder.
+
+
+## Picture
+
+<img src="/pics/WebPage.png" alt= "Web Page Pic">
